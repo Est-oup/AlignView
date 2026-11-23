@@ -1,10 +1,29 @@
-# AlignView 1.0
+# AlignView 1.0.0
+
+[![Bioconda version](https://img.shields.io/conda/vn/bioconda/alignview.svg?label=Bioconda)](https://anaconda.org/bioconda/alignview)
+[![Bioconda downloads](https://img.shields.io/conda/dn/bioconda/alignview.svg?label=Downloads)](https://anaconda.org/bioconda/alignview)
+[![Bioconda platforms](https://img.shields.io/conda/pn/bioconda/alignview.svg?label=Platforms)](https://anaconda.org/bioconda/alignview)
 
 **Load sequences, choose any analysis, and return to every earlier result.**
 
 AlignView is a terminal workspace for Linux and SSH, with an offline HTML companion. Data and Results stay accessible throughout the session, with dedicated readers for alignments, matches, trees and sequence analyses. You can select references from the evidence table, trace an alignment against a chosen sequence, export a region, and keep the exact calculation settings that produced the result.
 
 Python 3.10+ is required. The application uses only the standard library; scientific executables are optional and needed only for the calculation you choose. The application, source and single bundled manual use English.
+
+
+## Installation
+
+AlignView is available through [Bioconda](https://anaconda.org/bioconda/alignview).
+```bash
+micromamba create -n alignview -c conda-forge -c bioconda alignview
+micromamba activate alignview
+alignview
+```
+
+To check available external tools:
+```bash
+alignview --diagnose
+```
 
 ## Start with a task
 
